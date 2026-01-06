@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+langchain-community
+pdfplumber
+trafilatura
+faiss-cpu
+tiktoken
+python-dotenv
+lxml[html_clean]
+python-dotenv
